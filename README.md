@@ -40,5 +40,5 @@ Furthermore, the folder "Image_explaining_why_data_preprocessing_is_needed_after
    
 - stage_4_calculate_Ball_Control.ipynb: Jupyter Notebook containing the code to calculate ball possession and determine the ball control percentage for each team
 
-
+## Final Video Results
 https://github.com/user-attachments/assets/2b9a48bb-6475-450b-aa41-a2d5fb8cba86
